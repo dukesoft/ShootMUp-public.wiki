@@ -1,0 +1,1 @@
+The asset editor of Shoot 'm Up

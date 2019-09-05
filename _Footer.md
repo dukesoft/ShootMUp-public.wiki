@@ -1,0 +1,1 @@
+This guide is far from done - if you have any questions, please ask them in the Discord server: https://discord.gg/FFz5tzd

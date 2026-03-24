@@ -17,15 +17,20 @@ If you copy and paste that directory into the target for extraction, you will be
 ### Basic controls
 * **Left mouse button** (now shown as `LMB`) is generally to select, or spawn in an item.
 * **Right mouse button** (now shown as `RMB`) is usually "cancel" or "back" and unselects items
+
+#### Camera controls
 * **Middle mouse button** (now shown as `MMB`) is used to pan the camera (hold down and move mouse around)
 * `CTRL`+`LMB` to pan the camera
 * `CTRL`+`SCROLLWHEEL` to zoom
 
+#### Grid controls
 * `J` Toggle grid visibility
 * `K` Decrease grid size
 * `L` Increase grid size
 (grids are automatically used when placing walls)
 
+#### Other controls
+* `CTRL+D` Duplicate selected asset / texture / collider
 
 ### User interface
 ![Screenshot of the user interface](https://github.com/dukesoft/ShootMUp-public/raw/master/screenshot%20mapeditor%20howto.jpg)
@@ -40,7 +45,7 @@ If you copy and paste that directory into the target for extraction, you will be
 8. **Asset tool**. On the left you will have a list of available assets (loaded from `%LOCALAPPDATA%\ShootMUp\map_assets`) which you can place in the map. Select one on the left, **and select the depth on the right**. Then you can place your assets! `SCROLL` or `Z` / `X` to change the scale, `Left Arrow` or `Right Arrow` to rotate. You can always rescale / move / rotate your assets by selecting them again. You can re-order the depth by moving them around in the right "depth map". Delete an selected asset from your map by pressing `DELETE`
 9. **Spawn tool**. These spawns are needed for the game server so it knows where to spawn items. They are not visible in game, but are required! Be sure not to place spawns in unreachable areas, or outside of the map.
 10. **Lighting tool**. You can select a light mask on the left, and select its properties on the right.
-11. **Terrail type tool**. You'll have to cover the map in "terrain types" so the engine knows what type of sound effects / particle effects to use in that area. Can't have snow sounds on concrete right? Idea is simple - select a type on the left, and drag shapes over the areas until everything's covered. Try to prevent overlapping.
+11. **Terrain type tool**. You'll have to cover the map in "terrain types" so the engine knows what type of sound effects / particle effects to use in that area. Can't have snow sounds on concrete right? Idea is simple - select a type on the left, and drag shapes over the areas until everything's covered. Try to prevent overlapping.
 12. **Sound tool**. Select an ambient sound effect on the left, and place it in the map. You can edit the settings on the right, and preview with your mouse by selecting "PREVIEW ON MOUSE".
 13. **Lined sprites**. Pretty much the same as textures, allthough this way you can draw them as a line instead of placing them statically. This is great for textures like roads / trails / rivers.
 14. **Checkpoints**. Currently unused.
